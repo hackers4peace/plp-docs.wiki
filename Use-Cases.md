@@ -10,8 +10,10 @@ https://okfn.org
 * Projects https://okfn.org/get-involved/campaigns/
  
 ## Code for All
-http://www.codeforamerica.org/brigade/
-http://www.codeforamerica.org/api/
+http://www.codeforamerica.org/brigade | http://www.codeforamerica.org/api
+
+### Code for Germany
+http://codefor.de
 
 
 ## Edgeryders
