@@ -21,14 +21,21 @@ https://edgeryders.eu
 * Projects / Groups https://edgeryders.eu/en/projects
 * Events https://edgeryders.eu/en/events
 
+## unMonastery
+
+* People
+* Projects
+* Events
+
 ## OuiShare
 http://ouishare.net
 
-* People
+* People http://ouishare.net/en/about/members
 * Groups
 ** Local Groups http://ouishare.net/en/communities
 ** Knowledge Groups http://ouishare.net/en/communities/knowledge_groups
 * Events http://ouishare.net/en/events
+* Projects http://ouishare.net/en/projects
 
 ## Let's do it World
 http://letsdoitworld.org/
