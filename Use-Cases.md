@@ -3,9 +3,9 @@ https://okfn.org
 
 * People (807) http://okblogfarm.org/members/
 * Groups https://okfn.org/network/
-** Chapters (9)
-** Local Groups (50)
-** Working Groups (19) https://okfn.org/get-involved/working-groups/
+ * Chapters (9)
+ * Local Groups (50)
+ * Working Groups (19) https://okfn.org/get-involved/working-groups/
 * Events https://okfn.org/get-involved/events/
 * Projects https://okfn.org/get-involved/campaigns/
  
@@ -32,8 +32,8 @@ http://ouishare.net
 
 * People http://ouishare.net/en/about/members
 * Groups
-** Local Groups http://ouishare.net/en/communities
-** Knowledge Groups http://ouishare.net/en/communities/knowledge_groups
+ * Local Groups http://ouishare.net/en/communities
+ * Knowledge Groups http://ouishare.net/en/communities/knowledge_groups
 * Events http://ouishare.net/en/events
 * Projects http://ouishare.net/en/projects
 
