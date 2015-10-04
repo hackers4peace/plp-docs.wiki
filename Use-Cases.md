@@ -45,3 +45,7 @@ http://letsdoitworld.org/
 * People http://letsdoitworld.org/team
 * Groups http://letsdoitworld.org/countries
 * Events http://letsdoitworld.org/calendar
+
+## Misc
+
+* http://www.buckybox.com/team.html
